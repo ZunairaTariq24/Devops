@@ -1,6 +1,6 @@
 FROM ubuntu
 
-LABEL maintainer=zunairatariq985@gmail.com
+LABEL maintainer="zunairatariq985@gmail.com"
 
 COPY myfile /app/
 
